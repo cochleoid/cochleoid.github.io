@@ -15,8 +15,8 @@
 
   
   
-    <title>Mapping Between Geometric, Hypergeometric, and Higher-Order Functions &middot; Adrian Hernandez Vega</title>
-    <meta name="title" content="Mapping Between Geometric, Hypergeometric, and Higher-Order Functions &middot; Adrian Hernandez Vega">
+    <title>Geometric Sequences, Hypergeometric Sequences, and Partitions &middot; Adrian Hernandez Vega</title>
+    <meta name="title" content="Geometric Sequences, Hypergeometric Sequences, and Partitions &middot; Adrian Hernandez Vega">
   
 
   
@@ -31,7 +31,7 @@
     
   
   
-    <meta name="description" content="Proposing an open question regarding the complexities of the geometric, hypergeometric, and higher-order extensions: is there a well-defined operator to scale between levels?">
+    <meta name="description" content="Geometric sequences, hypergeometric sequences, and plane partitions.">
   
   
   
@@ -75,8 +75,8 @@
   
   <meta property="og:url" content="https://cochleoid.github.io/work/hypergeometricmapping/">
 	<meta property="og:site_name" content="Adrian Hernandez Vega">
-	<meta property="og:title" content="Mapping Between Geometric, Hypergeometric, and Higher-Order Functions">
-	<meta property="og:description" content="Proposing an open question regarding the complexities of the geometric, hypergeometric, and higher-order extensions: is there a well-defined operator to scale between levels?">
+	<meta property="og:title" content="Geometric Sequences, Hypergeometric Sequences, and Partitions">
+	<meta property="og:description" content="Geometric sequences, hypergeometric sequences, and plane partitions.">
 	<meta property="og:locale" content="en">
 	<meta property="og:type" content="article">
 		<meta property="article:section" content="work">
@@ -85,8 +85,8 @@
 
   
 	<meta name="twitter:card" content="summary">
-	<meta name="twitter:title" content="Mapping Between Geometric, Hypergeometric, and Higher-Order Functions">
-	<meta name="twitter:description" content="Proposing an open question regarding the complexities of the geometric, hypergeometric, and higher-order extensions: is there a well-defined operator to scale between levels?">
+	<meta name="twitter:title" content="Geometric Sequences, Hypergeometric Sequences, and Partitions">
+	<meta name="twitter:description" content="Geometric sequences, hypergeometric sequences, and plane partitions.">
 
   
   
@@ -383,9 +383,9 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "articleSection": "Work",
-    "name": "Mapping Between Geometric, Hypergeometric, and Higher-Order Functions",
-    "headline": "Mapping Between Geometric, Hypergeometric, and Higher-Order Functions",
-    "description": "Proposing an open question regarding the complexities of the geometric, hypergeometric, and higher-order extensions: is there a well-defined operator to scale between levels?",
+    "name": "Geometric Sequences, Hypergeometric Sequences, and Partitions",
+    "headline": "Geometric Sequences, Hypergeometric Sequences, and Partitions",
+    "description": "Geometric sequences, hypergeometric sequences, and plane partitions.",
     "inLanguage": "en",
     "url" : "https://cochleoid.github.io/work/hypergeometricmapping/",
     "author" : {
@@ -402,7 +402,7 @@
     
     
     "mainEntityOfPage": "https://cochleoid.github.io/work/hypergeometricmapping/",
-    "wordCount": "494"
+    "wordCount": "207"
   }]
   </script>
 
@@ -748,7 +748,7 @@
     <header id="single_header" class="mt-5 max-w-prose">
       
       <h1 class="mt-0 text-4xl font-extrabold text-neutral-900 dark:text-neutral">
-        Mapping Between Geometric, Hypergeometric, and Higher-Order Functions
+        Geometric Sequences, Hypergeometric Sequences, and Partitions
       </h1>
       <div class="mt-1 mb-6 text-base text-neutral-500 dark:text-neutral-400 print:hidden">
         
@@ -800,7 +800,7 @@
   <div class="flex flex-row flex-wrap items-center">
     
     
-      <time datetime="2026-04-07T00:00:00&#43;00:00">7 April 2026</time><span class="px-2 text-primary-500">&middot;</span><span>494 words</span><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">3 mins</span>
+      <time datetime="2026-04-07T00:00:00&#43;00:00">7 April 2026</time><span class="px-2 text-primary-500">&middot;</span><span>207 words</span><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">1 min</span>
     
 
     
@@ -984,120 +984,51 @@
     
 </h1>
 <div class="definition">
-<p><strong>Definition 1</strong> (Geometric Function). A geometric function is formed whenever an initial value is continuously multiplied by a constant factor <strong>r</strong>.
+<p><strong>Definition 1</strong> (Geometric Sequence). A geometric sequence is formed whenever an initial value \(a_0\) is multiplied at each step by a constant factor \(r\):
 </p>
 $$
-a_0 \xrightarrow{\times r} a_0r \xrightarrow{\times r} a_0r^2 \xrightarrow{\times r} a_0r^3 \xrightarrow{\times r} \cdots
+a_0 \xrightarrow{\times r} a_0r \xrightarrow{\times r} a_0r^2 \xrightarrow{\times r} a_0r^3 \xrightarrow{\times r} \cdots, \qquad a_n = a_0 r^n.
 $$</div>
 <div class="definition">
-<p><strong>Definition 2</strong> (Hypergeometric Function). Whenever a function’s term ratio depends on a rational function \(R(n)\), the function becomes hypergeometric. Geometric functions are a subcase of hypergeometric functions.</p>
-<ul>
-<li></li>
-</ul>
+<p><strong>Definition 2</strong> (Hypergeometric Sequence). Whenever a sequence&rsquo;s term ratio \(a_{n+1}/a_n\) is given by a rational function \(R(n)\), the sequence is hypergeometric. Geometric sequences are the constant-ratio subcase \(R(n) = r\).
+</p>
 $$
-a_0 \xrightarrow{\times R(0)} a_1 \xrightarrow{\times R(1)} a_2 \xrightarrow{\times R(2)} a_3 \xrightarrow{\times R(3)} \cdots
-$$<p><em>Since every term can be expressed as a product of consecutive ratios, the general term can be expressed as:</em></p>
-$$
-a_{n}=a_{0}\prod_{j=0}^{n-1}R\left(j\right)
+a_0 \xrightarrow{\times R(0)} a_1 \xrightarrow{\times R(1)} a_2 \xrightarrow{\times R(2)} a_3 \xrightarrow{\times R(3)} \cdots, \qquad a_{n}=a_{0}\prod_{j=0}^{n-1}R(j).
 $$</div>
-<div class="definition">
-<p><strong>Definition 3</strong> (\(q\)-series). A &ldquo;\(q\)-series&rdquo; is defined as a series with summands of the form \((1-a)(1-aq) \dots(1-aq^{n-1})\), which often involves the products of the form \((1-aq^k)\).</p>
-</div>
 
-<h1 class="relative group">Bases
-    <div id="bases" class="anchor"></div>
+<h1 class="relative group">Hierarchy
+    <div id="hierarchy" class="anchor"></div>
     
     <span
         class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
-        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#bases" aria-label="Anchor">#</a>
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#hierarchy" aria-label="Anchor">#</a>
     </span>
     
 </h1>
-<p>As a start, we can observe the initial dimensional growth in partition functions:
-</p>
-$$
-\underbrace{\prod_{n=1}^{\infty} \frac{1}{1-q^n}}_{\mathcal{G}_1 \text{ (Geometric Line)}}
-\quad\xrightarrow{q}\quad
-\underbrace{\prod_{n=1}^{\infty} \left(\frac{1}{1-q^n}\right)^n}_{\mathcal{G}_2 \text{ (Plane)}}
-$$<p>We will define the Geometric and Hypergeometric functions to be the base cases of the hierarchy, \(\mathcal{Y}_1\) and \(\mathcal{Y}_2\).</p>
+<p>We take geometric and hypergeometric sequences as the first two levels, \(\mathcal{Y}_1 \subset \mathcal{Y}_2\):</p>
 <table>
 	<thead>
 			<tr>
 					<th style="text-align: center">Hierarchy Level</th>
-					<th style="text-align: center">Function Type</th>
-					<th style="text-align: center">Form</th>
+					<th style="text-align: center">Sequence Type</th>
+					<th style="text-align: center">General Term</th>
 			</tr>
 	</thead>
 	<tbody>
 			<tr>
 					<td style="text-align: center">\(\mathcal{Y}_1\)</td>
 					<td style="text-align: center">Geometric</td>
-					<td style="text-align: center">\(a_{n}=a_{0}\left(r^{n-1}\right)\)</td>
+					<td style="text-align: center">\(a_{n}=a_{0}r^{n}\)</td>
 			</tr>
 			<tr>
 					<td style="text-align: center">\(\mathcal{Y}_2\)</td>
 					<td style="text-align: center">Hypergeometric</td>
-					<td style="text-align: center">\(a_{n}=a_{0}\prod_{j=0}^{n-1}R\left(j\right)\)</td>
+					<td style="text-align: center">\(a_{n}=a_{0}\prod_{j=0}^{n-1}R(j)\)</td>
 			</tr>
 	</tbody>
 </table>
-<p>Function case comparison.</p>
+<p>Base sequence classes.</p>
 
-<h1 class="relative group">Ackermann Complexity
-    <div id="ackermann-complexity" class="anchor"></div>
-    
-    <span
-        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
-        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#ackermann-complexity" aria-label="Anchor">#</a>
-    </span>
-    
-</h1>
-<p>We can connect our bases’ ratio generators to the Ackermann sequence for hyperoperations:</p>
-<ul>
-<li>
-<p>\(A_2\) - Additive Ratio Growth \(\mathcal{Y}_1\)</p>
-</li>
-<li>
-<p>\(A_3\) - Multiplicative Ratio Growth \(\mathcal{Y}_2\)</p>
-</li>
-<li>
-<p>\(A_4\) - Exponential Ratio Growth \(\mathcal{Y}_3\)</p>
-</li>
-<li>
-<p>\(A_5\) - Tetration Ratio Growth \(\mathcal{Y}_4\)</p>
-</li>
-<li>
-<p>\(\vdots\)</p>
-</li>
-<li>
-<p>\(A_n\) - Growth \(\mathcal{Y}_{n-1}\)</p>
-</li>
-</ul>
-<p>The hyperoperation sequence forms a natural connection to the current hierarchy, as geometric functions grow according to a linear \(r\) encompassed by &ldquo;additive ratio growth,&rdquo; while hypergeometric ratios grow according to a factorial (multiplicative growth). To derive \(\mathcal{Y}_3,\) we search for a function family whose ratios grow exponentially: the \(q\)-series.</p>
-$$
-(a;q)_n = \prod_{k=0}^{n-1} (1-aq^k)
-$$
-<h1 class="relative group">Operator
-    <div id="operator" class="anchor"></div>
-    
-    <span
-        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
-        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#operator" aria-label="Anchor">#</a>
-    </span>
-    
-</h1>
-<p>We will define the operator \(\varphi\) to be the transform from \(\mathcal{Y}_n\) to the \(\mathcal{Y}_{n+1}\) Similarly, \(\varphi^{-1}\) will transform \(\mathcal{Y}_n\) to \(\mathcal{Y}_{n-1}\).</p>
-$$
-\begin{matrix}
-\mathcal{Y}_n & \stackrel{\varphi}{\longrightarrow} & \mathcal{Y}_{n+1} \\
-\uparrow^{\varphi^{-1}} & & \downarrow^{\varphi} \\
-\mathcal{Y}_{n+1} & \stackrel{\varphi^{-1}}{\longleftarrow} & \mathcal{Y}_{n+2}
-\end{matrix}
-$$<p>
-If we want to transform a function in our hierarchy, we can perform the following:</p>
-$$
-\mathcal{Y}_{n+1} = a_0 \cdot \prod_{j=0}^{n-1}\varphi(R\left(j\right))
-$$
 <h1 class="relative group">Combinatorics
     <div id="combinatorics" class="anchor"></div>
     
@@ -1108,38 +1039,16 @@ $$
     
 </h1>
 <div class="theorem">
-<p><strong>Theorem 4</strong> (Bounded Box Partitions). MacMahon (1896) proved that the number of subset plane partitions of a bounded \(r\times s \times t\) box is given by:
+<p><strong>Theorem 3</strong> (Bounded Box Partitions). MacMahon proved that the number \(N(r,s,t)\) of plane partitions fitting inside an \(r\times s \times t\) box is given by
 </p>
 $$
-\prod_{i=1}^{r}\prod_{j=1}^{s}\frac{i+j+t-1}{i+j-1}
+N(r,s,t) = \prod_{i=1}^{r}\prod_{j=1}^{s}\frac{i+j+t-1}{i+j-1}.
 $$</div>
-<p>We can express the formula in general hierarchy form using the following identity:</p>
-<div class="identity*">
-<p><strong>Identity 1</strong> (Gamma Decomposition of a Product).
+<p>Using the Gamma identity \(\prod_{k=1}^{s}(x+k) = \frac{\Gamma(x+s+1)}{\Gamma(x+1)}\), we rewrite the inner product over \(j\):
 </p>
 $$
-\prod_{k=1}^{s}(x+k) = \frac{\Gamma(x+s+1)}{\Gamma(x+1)}
-$$</div>
-<p>We can group \(j\) outside of the sum for both the numerator and the denominator to apply the identity:
-</p>
-$$
-\begin{aligned}
-& \prod_{i=1}^{r}\prod_{j=1}^{s}\frac{i+j+t-1}{i+j-1}\\
-& = \prod_{i=1}^{r}\left(\prod_{j=1}^{s}\frac{\left(i+t-1\right)+j}{\left(i-1\right)+j}\right)\\
-& = \prod_{i=1}^{r} \frac{\Gamma\left(i+t+s\right)\Gamma\left(i\right)}{\Gamma\left(i+t\right)\Gamma\left(i+s\right)}
-\end{aligned}
-$$<p>Recalling our general hierarchy form, the inner product would simply be \(R(n)\). Since \(R(n)\) is composed of nested Gamma terms, \(N(r,s,t)\) must be in \(\mathcal{Y}_3.\) The formula that calculates partitions in 2D space is itself \(\mathcal{Y}_2\).</p>
-
-<h1 class="relative group">Existence
-    <div id="existence" class="anchor"></div>
-    
-    <span
-        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
-        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#existence" aria-label="Anchor">#</a>
-    </span>
-    
-</h1>
-<p>\(\textbf{Open Question:}\) Does an operator/transform \(\phi\) exist, and how would it be defined?</p>
+N(r,s,t) = \prod_{i=1}^{r}\left(\prod_{j=1}^{s}\frac{\left(i+t-1\right)+j}{\left(i-1\right)+j}\right) = \prod_{i=1}^{r} \frac{\Gamma\left(i+t+s\right)\Gamma\left(i\right)}{\Gamma\left(i+t\right)\Gamma\left(i+s\right)}. \tag{1}
+$$<p>For any fixed integer dimensions \(s, t \ge 0\), the inner factor \(R(i) = \prod_{j=1}^{s}\frac{i+j+t-1}{i+j-1}\) is a rational function of \(i\). Consequently, \(r \mapsto N(r,s,t)\) belongs to \(\mathcal{Y}_2\).</p>
 
           
           
