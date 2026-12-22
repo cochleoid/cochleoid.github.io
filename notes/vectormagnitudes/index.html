@@ -407,7 +407,7 @@
     "keywords": ["math","vectors","algebra"],
     
     "mainEntityOfPage": "https://cochleoid.github.io/notes/vectormagnitudes/",
-    "wordCount": "719"
+    "wordCount": "748"
   }]
   </script>
 
@@ -805,7 +805,7 @@
   <div class="flex flex-row flex-wrap items-center">
     
     
-      <time datetime="2025-07-11T00:00:00&#43;00:00">11 July 2025</time><span class="px-2 text-primary-500">&middot;</span><span>719 words</span><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">4 mins</span>
+      <time datetime="2025-07-11T00:00:00&#43;00:00">11 July 2025</time><span class="px-2 text-primary-500">&middot;</span><span>748 words</span><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">4 mins</span>
     
 
     
@@ -1071,20 +1071,20 @@ D &= M \cos(\theta) \\
     </span>
     
 </h3>
-<p>Let vectors \( [1, A] \) and \( [3, 4] \) have a dot product of 10 and form a \( 45^\circ \) angle. What is the value of \( A \)?</p>
+<p>Let vectors \( [1, A] \) and \( [3, 4] \) form a \( 45^\circ \) angle. What is the value of \( A \)?</p>
 \[
 \begin{aligned}
 D &= M \cos(\theta) \\
-10 &= 5 \cdot \sqrt{1^2 + A^2} \cdot \cos(45^\circ) \\
-10 &= 5 \cdot \sqrt{1 + A^2} \cdot \frac{\sqrt{2}}{2} \\
-2 &= \sqrt{1 + A^2} \cdot \frac{\sqrt{2}}{2} \\
-4 &= \sqrt{1 + A^2} \cdot \sqrt{2} \\
-\frac{4}{\sqrt{2}} &= \sqrt{1 + A^2} \\
-8 &= 1 + A^2 \\
-A^2 &= 7 \\
-A &= \pm \sqrt{7}
+3 + 4A &= 5 \cdot \sqrt{1^2 + A^2} \cdot \cos(45^\circ) \\
+3 + 4A &= 5 \cdot \sqrt{1 + A^2} \cdot \frac{\sqrt{2}}{2} \\
+\sqrt{2} \, (3 + 4A) &= 5 \sqrt{1 + A^2} \\
+2 (3 + 4A)^2 &= 25 (1 + A^2) \\
+7A^2 + 48A - 7 &= 0 \\
+(7A - 1)(A + 7) &= 0 \\
+A &= \frac{1}{7} \text{ or } -7
 \end{aligned}
-\]
+\]<p>Since \( A = -7 \) makes the dot product negative (an obtuse angle), it&rsquo;s extraneous, so \( A = \frac{1}{7} \).</p>
+
 <h3 class="relative group">Example: Vector Rotation
     <div id="example-vector-rotation" class="anchor"></div>
     
@@ -1094,7 +1094,7 @@ A &= \pm \sqrt{7}
     </span>
     
 </h3>
-<p>Let \( \vec{p} = [1, 2] \) and suppose it&rsquo;s rotated counterclockwise by \( 56^\circ \), resulting in a new vector \( \vec{r} = [A, B] \) such that the dot product is 30. What is the new vector?</p>
+<p>Let \( \vec{p} = [1, 2] \) and suppose it&rsquo;s rotated counterclockwise by \( 56^\circ \) and stretched, resulting in a new vector \( \vec{r} = [A, B] \) such that the dot product is 30. What is the new vector?</p>
 \[
 \begin{aligned}
 D &= M \cos(\theta) \\
@@ -1117,7 +1117,7 @@ A + 2B &= 30
 \]<p>Solving this system yields the approximate solutions:</p>
 <ul>
 <li>\( [-11.79, 20.90] \)</li>
-<li>\( [23.80, 3.10] \)</li>
+<li>\( [23.79, 3.10] \)</li>
 </ul>
 <p>Only the first is a counterclockwise rotation, so the final answer is approximately<br>
 <strong>\( \vec{r} \approx [-11.79, 20.90] \)</strong></p>
