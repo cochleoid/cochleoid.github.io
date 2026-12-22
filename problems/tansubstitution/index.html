@@ -408,7 +408,7 @@
     "keywords": ["math","integration","substitution","trigonometry"],
     
     "mainEntityOfPage": "https://cochleoid.github.io/problems/tansubstitution/",
-    "wordCount": "363"
+    "wordCount": "364"
   }]
   </script>
 
@@ -806,7 +806,7 @@
   <div class="flex flex-row flex-wrap items-center">
     
     
-      <time datetime="2025-08-30T00:00:00&#43;00:00">30 August 2025</time><span class="px-2 text-primary-500">&middot;</span><span>363 words</span><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">2 mins</span>
+      <time datetime="2025-08-30T00:00:00&#43;00:00">30 August 2025</time><span class="px-2 text-primary-500">&middot;</span><span>364 words</span><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">2 mins</span>
     
 
     
@@ -979,24 +979,14 @@
         <div class="article-content max-w-prose mb-20">
           
 
-
-<h1 class="relative group">Tangent Substitution in Integration
-    <div id="tangent-substitution-in-integration" class="anchor"></div>
-    
-    <span
-        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
-        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#tangent-substitution-in-integration" aria-label="Anchor">#</a>
-    </span>
-    
-</h1>
-<p>We are going to cover one of the main three types of <strong>trigonometric substitution</strong>.</p>
+<p><em>Note: this article is an audio transcription.</em></p>
+<p>We are going to cover one of the three main types of <strong>trigonometric substitution</strong>.</p>
 <p>You might be asking: <em>why do we need trig for this?</em><br>
 After all, this looks like just a rational expression:</p>
 \[
 \int \frac{1}{x^2 + 16} \, dx
-\]<p>And you’d be right: tt is rational indeed. But with methods we’ve learned so far (like \( u \)-substitution or integration by parts), there won’t be a compatible term to make progress.</p>
+\]<p>And you’d be right: it is rational indeed. But with methods we’ve learned so far (like \( u \)-substitution or integration by parts), there won’t be a compatible term to make progress.</p>
 <p>That’s where the tangent substitution comes in.</p>
-<hr>
 
 <h2 class="relative group">Step 1: Substitution
     <div id="step-1-substitution" class="anchor"></div>
@@ -1011,7 +1001,6 @@ After all, this looks like just a rational expression:</p>
 \[
 x = 4 \tan \theta
 \]<p>Why 4? Because when we square this, the \( 4^2 \) matches the \( 16 \) in the denominator.</p>
-<hr>
 
 <h2 class="relative group">Step 2: Rewrite the Denominator
     <div id="step-2-rewrite-the-denominator" class="anchor"></div>
@@ -1034,8 +1023,7 @@ x^2 + 16 = (4 \tan \theta)^2 + 16 = 16 \tan^2 \theta + 16
 \]<p>So the denominator becomes:</p>
 \[
 16 \sec^2 \theta
-\]<hr>
-
+\]
 <h2 class="relative group">Step 3: Adjust the Integral
     <div id="step-3-adjust-the-integral" class="anchor"></div>
     
@@ -1052,7 +1040,6 @@ x^2 + 16 = (4 \tan \theta)^2 + 16 = 16 \tan^2 \theta + 16
 \[
 \frac{1}{16} \int \cos^2 \theta \, dx
 \]<p>But here’s a problem: the integral is still in terms of \( dx \), while our substitution is in terms of \( \theta \).</p>
-<hr>
 
 <h2 class="relative group">Step 4: Differentiate the Substitution
     <div id="step-4-differentiate-the-substitution" class="anchor"></div>
@@ -1069,8 +1056,7 @@ x = 4 \tan \theta
 \]<p>Differentiate:</p>
 \[
 dx = 4 \sec^2 \theta \, d\theta
-\]<hr>
-
+\]
 <h2 class="relative group">Step 5: Replace \( dx \)
     <div id="step-5-replace" class="anchor"></div>
     
@@ -1089,8 +1075,7 @@ dx = 4 \sec^2 \theta \, d\theta
 \]<p>Since \(\cos^2 \theta \cdot \sec^2 \theta = 1\):</p>
 \[
 \frac{1}{4} \int 1 d\theta
-\]<hr>
-
+\]
 <h2 class="relative group">Step 6: Integration
     <div id="step-6-integration" class="anchor"></div>
     
@@ -1103,8 +1088,7 @@ dx = 4 \sec^2 \theta \, d\theta
 <p>This is straightforward:</p>
 \[
 \frac{1}{4} \theta + C
-\]<hr>
-
+\]
 <h2 class="relative group">Step 7: Back-Substitute
     <div id="step-7-back-substitute" class="anchor"></div>
     
@@ -1120,24 +1104,14 @@ x = 4 \tan \theta \quad \Rightarrow \quad \theta = \arctan\!\left(\frac{x}{4}\ri
 \]<p>So the final answer is:</p>
 \[
 \int \frac{1}{x^2 + 16} \, dx = \frac{1}{4} \arctan\!\left(\frac{x}{4}\right) + C
-\]<hr>
-<p><strong>Final Result:</strong></p>
+\]<p><strong>Final Result:</strong></p>
 \[
 \frac{1}{4} \arctan\!\left(\frac{x}{4}\right) + C
-\]
-<h2 class="relative group">Prefer video? Watch the full explanation here:<br>
+\]<p>Prefer video? Watch the full explanation here:<br>
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
 			<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/9QswYqkFTrc?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"></iframe>
 		</div>
-
-    <div id="hahahugoshortcode44s1hbhb" class="anchor"></div>
-    
-    <span
-        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
-        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#hahahugoshortcode44s1hbhb" aria-label="Anchor">#</a>
-    </span>
-    
-</h2>
+</p>
 
           
           

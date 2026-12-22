@@ -402,7 +402,7 @@
     
     
     "mainEntityOfPage": "https://cochleoid.github.io/problems/matrixfloors/",
-    "wordCount": "667"
+    "wordCount": "673"
   }]
   </script>
 
@@ -800,7 +800,7 @@
   <div class="flex flex-row flex-wrap items-center">
     
     
-      <time datetime="2026-02-24T00:00:00&#43;00:00">24 February 2026</time><span class="px-2 text-primary-500">&middot;</span><span>667 words</span><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">4 mins</span>
+      <time datetime="2026-02-24T00:00:00&#43;00:00">24 February 2026</time><span class="px-2 text-primary-500">&middot;</span><span>673 words</span><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">4 mins</span>
     
 
     
@@ -1021,10 +1021,10 @@ $$
 <p>Prove/disprove: \(\alpha\) diverges.</p>
 </li>
 <li>
-<p>Prove/disprove: \(\alpha < 3930!\)</p>
+<p>Express \(\alpha\) in terms of factorials and prime-counting or divisor functions.</p>
 </li>
 <li>
-<p>Express \(\alpha\) in terms of factorials and prime-counting or divisor functions.</p>
+<p>Prove/disprove: \(\alpha < 3930!\)</p>
 </li>
 </ol>
 
@@ -1093,7 +1093,7 @@ $$
 $$<p>
 </p>
 $$
-786+157+31+6+1=\boxed{980}
+786+157+31+6+1=\boxed{981}
 $$
 <h2 class="relative group">Sum of Entries
     <div id="sum-of-entries-1" class="anchor"></div>
@@ -1112,7 +1112,7 @@ $$
 $$
     \left\lfloor \dfrac{3930}{k^n} \right\rfloor=0
 $$<p>
-for positive integer \(n\), implying that every entry in \(k\)’s column is 0. Since all subsequent columns contain larger primes, their entries must also be zero. Apply the same argument to a row’s columns to show that their values vanish with higher exponents. Every column has a finite number of non-zero elements, and there is a finite number of columns prior to \(k\)’s:</p>
+for positive integer \(n\), implying that every entry in \(k\)’s column is 0. Since all subsequent columns contain larger primes, their entries must also be zero. Apply the same argument to a column’s rows to show that their values vanish with higher exponents. Every column has a finite number of non-zero elements, and there is a finite number of columns prior to \(k\)’s:</p>
 <p>The sum \(\alpha\) is thus finite: \(\boxed{\textbf{convergent}}\)</p>
 </li>
 <li>
@@ -1175,13 +1175,12 @@ $$
     \begin{aligned}
     \sum_{n=1}^{\infty} \left\lfloor \frac{3930}{p_n^{\,n}} \right\rfloor
     &=
-    \left\lfloor \frac{3930}{2^1} \right\rfloor
-\left\lfloor \frac{3930}{3^2} \right\rfloor
-\left\lfloor \frac{3930}{5^3} \right\rfloor
+    \left\lfloor \frac{3930}{2^1} \right\rfloor +
+\left\lfloor \frac{3930}{3^2} \right\rfloor +
+\left\lfloor \frac{3930}{5^3} \right\rfloor +
 \left\lfloor \frac{3930}{7^4} \right\rfloor \\
-    &\quad
-\left\lfloor \frac{3930}{11^5} \right\rfloor
-\left\lfloor \frac{3930}{13^6} \right\rfloor
+    &\quad {}+ \left\lfloor \frac{3930}{11^5} \right\rfloor +
+\left\lfloor \frac{3930}{13^6} \right\rfloor +
 \cdots \\
     &= 1965 + 436 + 31 + 1 + 0 + 0 + \cdots \\
     &= \boxed{2433}

@@ -402,7 +402,7 @@
     
     
     "mainEntityOfPage": "https://cochleoid.github.io/problems/gaussproofs/",
-    "wordCount": "587"
+    "wordCount": "592"
   }]
   </script>
 
@@ -800,7 +800,7 @@
   <div class="flex flex-row flex-wrap items-center">
     
     
-      <time datetime="2023-04-01T00:00:00&#43;00:00">1 April 2023</time><span class="px-2 text-primary-500">&middot;</span><span>587 words</span><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">3 mins</span>
+      <time datetime="2023-04-01T00:00:00&#43;00:00">1 April 2023</time><span class="px-2 text-primary-500">&middot;</span><span>592 words</span><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">3 mins</span>
     
 
     
@@ -987,7 +987,7 @@ $$
     </span>
     
 </h1>
-<p>The sum of the first <em>n</em> natural numbers is equal to the <em>n</em>th triangular number. Let \(T_n\) denote the <em>n</em>th triangular number. The triangular numbers seem to follow a straight path along Pascal’s Triangle, as shown by the bolded below.<br>
+<p>The sum of the first <em>n</em> natural numbers is equal to the <em>n</em>th triangular number. Let \(T_n\) denote the <em>n</em>th triangular number. The triangular numbers seem to follow a straight path along Pascal’s Triangle, as shown by the bolded numbers below.<br>
 <figure><img
     class="my-0 rounded-md"
     loading="lazy"
@@ -1001,16 +1001,14 @@ $$
     sizes="(min-width: 768px) 50vw, 65vw"
     data-zoom-src="/problems/gaussproofs/image1.png"></figure>
 </p>
-<p>Proving their relative position inductively is simple. It is obvious that S(1) is true, so S(n+1) follows. Being in the (\(n+2\))th row and the second position, \(T_{n+1}\) would be right below \(T_n\). Since \(T_{n+1}\) is equal to the quantity \(T_{n}+n+1\), and since any element in Pascal’s Triangle is equal to the two above it, the element next to \(T_n\) must be equal to \(n+1\), thus always generating a triangular number.</p>
+<p>Proving their relative position inductively is simple. It is obvious that S(1) is true, so it remains to show that S(n+1) follows. Being in the (\(n+2\))th row and the second position, \(T_{n+1}\) would be right below \(T_n\). Since \(T_{n+1}\) is equal to the quantity \(T_{n}+n+1\), and since any element in Pascal’s Triangle is equal to the sum of the two above it, the element next to \(T_n\) must be equal to \(n+1\), thus always generating a triangular number.</p>
 <div class="lemma">
-<p><strong>Lemma 1</strong>. *There exists a formula for computing binomial coefficients.
+<p><strong>Lemma 1</strong>. <em>There exists a formula for computing binomial coefficients.</em>
 </p>
 $$
 \binom{n}{k}=\frac{n!}{k!(n-k)!}
-$$<p>
-*</p>
-</div>
-<p>The \(n\)th triangular is in \(\binom{n+1}{2}\). Lemma 1.1 will then lead to the formula for the \(n\)th triangular.
+$$</div>
+<p>The \(n\)th triangular number is \(\binom{n+1}{2}\). Lemma 1 will then lead to the formula for the \(n\)th triangular.
 </p>
 $$
 \begin{aligned}
@@ -1074,7 +1072,7 @@ $$
 <div class="lemma">
 <p><strong>Lemma 3</strong>. <em>The sum of an arithmetic sequence is equal to the mean multiplied by the amount of entries.</em></p>
 </div>
-<p>This implies that the mean of the first \(n\) numbers is equal to \(\frac{(n+1)}{2}\), as the first term is 1 and the last is \(n\). Multiplying the mean by the amount of terms in the sequence is equal to the sum of the sequence; there are \(n\) terms in the sum of the first \(n\) numbers, so their sum is equal to \(\frac{n(n+1)}{2}\).</p>
+<p>This implies that the mean of the first \(n\) numbers is equal to \(\frac{(n+1)}{2}\), as the first term is 1 and the last is \(n\). Multiplying the mean by the amount of terms in the sequence gives the sum of the sequence; there are \(n\) terms in the sum of the first \(n\) numbers, so their sum is equal to \(\frac{n(n+1)}{2}\).</p>
 
 <h1 class="relative group">Quadratic Proof
     <div id="quadratic-proof" class="anchor"></div>
@@ -1090,7 +1088,7 @@ The sequence follows: \(\{0, 1, 3, 6, 10\ldots\}\). The first differences are \(
 <div class="lemma">
 <p><strong>Lemma 4</strong>. <em>The \(a\) term of \(f(n)\) is equal to half the second difference; the \(c\) term is equal to \(f(0)\).</em></p>
 </div>
-<p>Following Lemma 7.1, the \(a\) coefficient of \(f(n)\) is \(\frac{1}{2}\), and the \(c\) coefficient is 0, so there is no constant term. To find the coefficient of \(b\), one must substitute given terms. We will use the \(5\)th term of the sequence as an example.
+<p>Following Lemma 4, the \(a\) coefficient of \(f(n)\) is \(\frac{1}{2}\), and the \(c\) coefficient is 0, so there is no constant term. To find the coefficient \(b\), one must substitute given terms. We will use the \(5\)th term of the sequence as an example.
 </p>
 $$
 \begin{aligned}

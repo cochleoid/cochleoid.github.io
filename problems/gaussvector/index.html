@@ -980,16 +980,7 @@
         <div class="article-content max-w-prose mb-20">
           
 
-
-<h2 class="relative group">Vector Summation Trick (Inspired by Gauss)
-    <div id="vector-summation-trick-inspired-by-gauss" class="anchor"></div>
-    
-    <span
-        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
-        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#vector-summation-trick-inspired-by-gauss" aria-label="Anchor">#</a>
-    </span>
-    
-</h2>
+<p><em>Note: this article is an audio transcription.</em></p>
 <p>In this article we&rsquo;re going to be dealing with a little vector sum.</p>
 <p>We&rsquo;re given:</p>
 \[
@@ -1000,7 +991,6 @@ i \\
 i + 1
 \end{bmatrix}
 \]<p>And if we don&rsquo;t recognize this sum immediately, it&rsquo;s usually a good idea to try a few terms and look for a pattern.</p>
-<hr>
 
 <h2 class="relative group">Trying a Few Terms
     <div id="trying-a-few-terms" class="anchor"></div>
@@ -1040,7 +1030,6 @@ i + 1
 101
 \end{bmatrix}
 \]<p>So, what are we really summing here?</p>
-<hr>
 
 <h2 class="relative group">Adding Vectors
     <div id="adding-vectors" class="anchor"></div>
@@ -1052,30 +1041,19 @@ i + 1
     
 </h2>
 <p>When you add column vectors, you add component-wise. So this becomes:</p>
-
-<h1 class="relative group">[
-\sum_{i=1}^{100}
+\[
+\sum_{i=1}^{100} 
 \begin{bmatrix}
-i - 1 \
-i \
+i - 1 \\
+i \\
 i + 1
 \end{bmatrix}
-    <div id="endbmatrix" class="anchor"></div>
-    
-    <span
-        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
-        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#endbmatrix" aria-label="Anchor">#</a>
-    </span>
-    
-</h1>
-<p>\begin{bmatrix}
-\sum_{i=1}^{100} (i - 1) \
-\sum_{i=1}^{100} i \
+= \begin{bmatrix}
+\sum_{i=1}^{100} (i - 1) \\
+\sum_{i=1}^{100} i \\
 \sum_{i=1}^{100} (i + 1)
 \end{bmatrix}
-]</p>
-<p>Now we can break each of these down.</p>
-<hr>
+\]<p>Now we can break each of these down.</p>
 
 <h2 class="relative group">Middle Term: Gauss Trick
     <div id="middle-term-gauss-trick" class="anchor"></div>
@@ -1103,8 +1081,7 @@ i + 1
 \]<p>So the <strong>middle element</strong> in our vector sum is:</p>
 \[
 \sum_{i=1}^{100} i = 5050
-\]<hr>
-
+\]
 <h2 class="relative group">Top Term: Each \( i - 1 \)
     <div id="top-term-each" class="anchor"></div>
     
@@ -1117,8 +1094,7 @@ i + 1
 <p>This is just shifting each term down by 1, so it&rsquo;s:</p>
 \[
 \sum_{i=1}^{100} (i - 1) = \sum_{i=1}^{100} i - 100 = 5050 - 100 = 4950
-\]<hr>
-
+\]
 <h2 class="relative group">Bottom Term: Each \( i + 1 \)
     <div id="bottom-term-each" class="anchor"></div>
     
@@ -1131,8 +1107,7 @@ i + 1
 <p>Each term is bumped up by 1:</p>
 \[
 \sum_{i=1}^{100} (i + 1) = \sum_{i=1}^{100} i + 100 = 5050 + 100 = 5150
-\]<hr>
-
+\]
 <h2 class="relative group">Final Answer
     <div id="final-answer" class="anchor"></div>
     
@@ -1149,8 +1124,7 @@ i + 1
 5050 \\
 5150
 \end{bmatrix}
-\]<hr>
-
+\]
 <h2 class="relative group">Credits
     <div id="credits" class="anchor"></div>
     
