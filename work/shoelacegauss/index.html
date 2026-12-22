@@ -1047,7 +1047,7 @@ $$
 $$<p>Reduce the last two determinants:
 </p>
 $$
-= \frac{1}{2} \left( \begin{vmatrix}
+= \frac{1}{2} \left| \begin{vmatrix}
  0&0  \\
  0&1
 \end{vmatrix} +\begin{vmatrix}
@@ -1071,17 +1071,17 @@ $$
  n-1&n  \\
  n&n
 \end{vmatrix}
--n^2 \right)
+-n^2 \right|
 $$<p>
 Notice how every matrix in an odd position is just an increment of the first one; similarly, every matrix in an even position is an increment of the second one.</p>
 <div>
 $$
 \begin{aligned}
-& \frac{1}{2} \left( \sum_{j=0}^{n-1} \begin{vmatrix} j & j \\ j & j+1 \end{vmatrix} + \sum_{j=0}^{n-1} \begin{vmatrix} j & j+1 \\ j+1 & j+1 \end{vmatrix} -n^2 \right) \\
-& = \frac{1}{2} \left( \sum_{j=0}^{n-1} \left( \begin{vmatrix} j & j \\ j & j+1 \end{vmatrix} + \begin{vmatrix} j & j+1 \\ j+1 & j+1 \end{vmatrix} \right) - n^2 \right) \\
-& = \frac{1}{2} \left( \sum_{j=0}^{n-1} \left[ j(j+1) - j^2 + j(j+1) - (j+1)^2 \right] - n^2 \right) \\
-& = \frac{1}{2} \left( \sum_{j=0}^{n-1} [ -1 ] - n^2 \right) \\
-& = \frac{1}{2} ( -n - n^2 ) \\
+& \frac{1}{2} \left| \sum_{j=0}^{n-1} \begin{vmatrix} j & j \\ j & j+1 \end{vmatrix} + \sum_{j=0}^{n-1} \begin{vmatrix} j & j+1 \\ j+1 & j+1 \end{vmatrix} -n^2 \right| \\
+& = \frac{1}{2} \left| \sum_{j=0}^{n-1} \left( \begin{vmatrix} j & j \\ j & j+1 \end{vmatrix} + \begin{vmatrix} j & j+1 \\ j+1 & j+1 \end{vmatrix} \right) - n^2 \right| \\
+& = \frac{1}{2} \left| \sum_{j=0}^{n-1} \left[ j(j+1) - j^2 + j(j+1) - (j+1)^2 \right] - n^2 \right| \\
+& = \frac{1}{2} \left| \sum_{j=0}^{n-1} [ -1 ] - n^2 \right| \\
+& = \frac{1}{2} \left| -n - n^2 \right| \\
 & \implies \boxed{T_n = \frac{n(n+1)}{2}}
 \end{aligned}
 $$
