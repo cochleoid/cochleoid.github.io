@@ -402,7 +402,7 @@
     
     
     "mainEntityOfPage": "https://cochleoid.github.io/work/nestedgammainduction/",
-    "wordCount": "482"
+    "wordCount": "479"
   }]
   </script>
 
@@ -800,7 +800,7 @@
   <div class="flex flex-row flex-wrap items-center">
     
     
-      <time datetime="2026-06-06T00:00:00&#43;00:00">6 June 2026</time><span class="px-2 text-primary-500">&middot;</span><span>482 words</span><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">3 mins</span>
+      <time datetime="2026-06-06T00:00:00&#43;00:00">6 June 2026</time><span class="px-2 text-primary-500">&middot;</span><span>479 words</span><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">3 mins</span>
     
 
     
@@ -1031,7 +1031,7 @@ $$</em></p>
     
 </h1>
 <div class="theorem">
-<p><strong>Theorem 4</strong> (Leading Asymptotic of the Multi-Gamma Functions). <em>The Leading Asymptotic of \(\log G_n(x)\) has complexity \(\Theta(x^n \log x)\).</em></p>
+<p><strong>Theorem 4</strong> (Leading Asymptotic of the Multi-Gamma Functions). <em>The Leading Asymptotic of \(\log G_n(x)\) is \(\frac{1}{n!} x^n \log x\).</em></p>
 </div>
 <div class="proof">
 <p><em>Proof.</em> We proceed by way of mathematical induction, showing the base case (\(n=1\)) and then proving for general \(n\) with \(n-1\) as inductive hypothesis.<br>
@@ -1053,7 +1053,7 @@ $$
 \end{aligned}
 $$<p>
 <strong>Inductive Step: \(n-1\)</strong></p>
-<p>Assume as inductive hypothesis that \(\log G_{n-1}(x)\) has complexity \(\Theta(x^{n-1} \log x)\).<br>
+<p>Assume as inductive hypothesis that \(\log G_{n-1}(x)\) \(\sim \frac{1}{(n-1)!} x^{n-1} \log x\).<br>
 A level \(G_n\) can be written as a finite product of the previous level.
 </p>
 $$G_n\left(x+1\right)=\prod_{k=1}^{x} G_{n-1}(k)$$<p>Taking the logarithm allows us to convert the right into summations:
@@ -1063,23 +1063,23 @@ $$
            & \log\left(G_{n}\left(x+1\right)\right)=\sum_{k=1}^{x}\log\left(G_{n-1}(k)\right)
        \end{aligned}
 $$<p>
-Substitute the summand with the inductive hypothesis and rewrite in terms of an integral:</p>
+By divergence, substitute the summand with the inductive hypothesis and rewrite in terms of an integral:</p>
 $$
 \begin{aligned}
         \log\left(G_{n}\left(x+1\right)\right)& =\sum_{k=1}^{x}\log\left(G_{n-1}\left(k\right)\right) \\
-           & \asymp\sum_{k=1}^{x}k^{n-1}\log k \\
-            & = \int_{1}^{x}\left(k^{n-1}\log k\right)dk+\text{O}\left(x^{n-1}\log x\right)\\
+           & \sim\frac{1}{(n-1)!}\sum_{k=1}^{x}k^{n-1}\log k \\
+            & = \frac{1}{(n-1)!}\int_{1}^{x}\left(k^{n-1}\log k\right)dk+\text{O}\left(x^{n-1}\log x\right)\\
        \end{aligned}
 $$<p>With Integration by Parts, the resulting integral can be written as:
 </p>
 $$
 \begin{aligned}
-       & \left. \left[ \frac{k^{n}\left(n\log\left(k\right)-1\right)}{n^{2}} \right] \right|_{1}^{x} +       \text{O}\left(x^{n-1}\log x\right) \\
-        &=\frac{x^{n}\left(n\log x-1\right)}{n^{2}}-\frac{\left(n\log1-1\right)}{n^{2}} + \text{O}\left(x^{n-1}\log x\right) \\
-           &=\frac{x^{n}\left(n\log x-1\right)}{n^{2}}+\frac{1}{n^{2}} + \text{O}\left(x^{n-1}\log x\right) \\
+       & \frac{1}{(n-1)!} \left. \left[ \frac{k^{n}\left(n\log\left(k\right)-1\right)}{n^{2}} \right] \right|_{1}^{x} +       \text{O}\left(x^{n-1}\log x\right) \\
+        &=\frac{1}{(n-1)!}\left(\frac{x^{n}\left(n\log x-1\right)}{n^{2}}-\frac{\left(n\log1-1\right)}{n^{2}}\right) + \text{O}\left(x^{n-1}\log x\right) \\
+           &=\frac{1}{(n-1)!}\left(\frac{x^{n}\left(n\log x-1\right)}{n^{2}}+\frac{1}{n^{2}}\right) + \text{O}\left(x^{n-1}\log x\right) \\
        \end{aligned}
 $$<p>
-Since the leading term is of order \(x^n\log x\), and the remaining term \(\text{O}\left(x^{n-1}\log x\right)\) grows slower, the complexity of \(\log G_n\) must be \(\Theta (x^n \log x)\) ◻</p>
+Since the leading term is \(\frac{1}{n!} x^n\log x\), and the remaining term \(\text{O}\left(x^{n-1}\log x\right)\) grows slower, \(\log G_n \sim \frac{1}{n!} x^n\log x\) ◻</p>
 </div>
 
 <h1 class="relative group">References

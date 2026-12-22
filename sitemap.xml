@@ -219,12 +219,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://cochleoid.github.io/notes/derivativerules/</loc>
-    <lastmod>2024-03-10T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://cochleoid.github.io/notes/introinverses/</loc>
     <lastmod>2024-03-04T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
