@@ -868,21 +868,23 @@
     <div class="nse-out" id="nse-out"><div class="nse-ph">Results will appear here.</div></div>
   </div>
   
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/jstat/1.9.6/jstat.min.js"></script>
   <script>
   const fmt=v=>v.toFixed(1)+'%';
+  const csv=async f=>{const r=await fetch(f);if(!r.ok)throw 0;const[h,...rows]=(await r.text()).trim().split(/\r?\n/).map(l=>l.split(','));return rows.map(c=>Object.fromEntries(h.map((k,i)=>[k,c[i]])))};
+  const mean=a=>a.reduce((s,v)=>s+v,0)/a.length;
+  
+  const tail=z=>{const x=Math.abs(z)/Math.SQRT2,t=1/(1+.47047*x),q=t*(.3480242-t*(.0958798-t*.7478556))*Math.exp(-x*x)/2;return z>0?q:1-q};
   function interp(x,d){if(x<=d[0].r)return d[0].p;if(x>=d.at(-1).r)return d.at(-1).p;let i=d.findIndex((v,j)=>x>=v.r&&x<=d[j+1].r);return d[i].p+(x-d[i].r)*(d[i+1].p-d[i].p)/(d[i+1].r-d[i].r)}
   async function nseCalc(){
     const out=document.getElementById('nse-out');
     try{
-      const[pD,mD]=await Promise.all([d3.csv("percentiles.csv"),d3.csv("means.csv")]);
+      const[pD,mD]=await Promise.all([csv("percentiles.csv"),csv("means.csv")]);
       const lvl=document.getElementById('level').value,div=document.getElementById('division').value.trim();
       const comp=+document.getElementById('perf').value*.6+ +document.getElementById('cont').value*.4;
       const N=mD.filter(d=>d.Level==lvl&&d.Category.trim()===div).reduce((s,d)=>s+ +d.N,0);
       const proj=[...new Set(pD.map(d=>d.Year))].map(y=>{let s=pD.filter(d=>d.Year==y&&d.Level==lvl&&d.Division.trim()===div).map(d=>({r:+d.RawScore,p:+d.Percentile})).sort((a,b)=>a.r-b.r);return s.length>1?interp(comp,s):(s[0]?.p||null)}).filter(v=>v!==null);
       if(!proj.length){out.innerHTML='<div class="nse-ph">No data found.</div>';return}
-      const avg=jStat.mean(proj),dev=Math.max(jStat.stdev(proj),2),p=c=>1-jStat.normal.cdf(c,avg,dev);
+      const avg=mean(proj),dev=Math.max(Math.sqrt(mean(proj.map(v=>(v-avg)**2))),2),p=c=>tail((c-avg)/dev);
       out.innerHTML=`<div class="nse-r"><h3>Forecast Results</h3><p>Composite: <strong>${comp.toFixed(2)}</strong></p><p>Avg Percentile: <strong>${avg.toFixed(1)}</strong></p>
       <div class="nse-medals">
         <div class="nse-row"><span>🥇 Gold</span><strong>${fmt(p(95)*100)}</strong></div>
