@@ -131,8 +131,8 @@
   <link
     type="text/css"
     rel="stylesheet"
-    href="/css/main.bundle.min.c9f7a44f4f3cb4c591b35d7e9b8b2228447279215a7581adf00365ca8749796faf7737480a418017e16f92d64af016ad15856eb56c01e9ffda1b9c6d70d08a41.css"
-    integrity="sha512-yfekT088tMWRs11&#43;m4siKERyeSFadYGt8ANlyodJeW&#43;vdzdICkGAF&#43;FvktZK8BatFYVutWwB6f/aG5xtcNCKQQ==">
+    href="/css/main.bundle.min.df6e4a845d3614cadac936bb27624ccb3784068f35b0afab077b4fbc7b259ae2633648eb0450487728a4c577a1cb6b9d112ba7c2e7207c2e86e6d49c061bc468.css"
+    integrity="sha512-325KhF02FMrayTa7J2JMyzeEBo81sK&#43;rB3tPvHslmuJjNkjrBFBIdyikxXehy2udESunwucgfC6G5tScBhvEaA==">
 
   
   
@@ -987,7 +987,7 @@
 <p>Consider:
 </p>
 $$
-S = \frac{1}{\sqrt{1}+\sqrt{3}}+\frac{1}{\sqrt{5}+\sqrt{7}}+\frac{1}{\sqrt{9}+\sqrt{11}}+...\frac{1}{\sqrt{9997}+\sqrt{9999}}
+S = \frac{1}{\sqrt{1}+\sqrt{3}}+\frac{1}{\sqrt{5}+\sqrt{7}}+\frac{1}{\sqrt{9}+\sqrt{11}}+\dots+\frac{1}{\sqrt{9997}+\sqrt{9999}}
 $$<p>Is \(S\) less than or greater than \(24\)?</p>
 
 <h1 class="relative group">Solution 1: Integration Solution
@@ -1016,7 +1016,7 @@ $$
 \begin{aligned}
 & \int \frac{\sqrt{4n-1}-\sqrt{4n-3}}{2}dn \\
 & =\frac{1}{2}\left(\int \sqrt{4n-1}dn- \int \sqrt{4n-3}dn\right) \\
-& =\frac{1}{2}\left(\frac{1}{4}\int\sqrt{u_{1}}du_{1}-\frac{1}{4}\int\sqrt{u_{2}}du_{2}\right)
+& =\frac{1}{2}\left(\frac{1}{4}\int\sqrt{u_{2}}du_{2}-\frac{1}{4}\int\sqrt{u_{1}}du_{1}\right)
 \end{aligned}
 $$<p>Using the standard power rule, \(\int \sqrt{x} dx = \frac{2}{3} x^{\frac{3}{2}} + C\)</p>
 $$
@@ -1047,9 +1047,9 @@ $$<p>Evaluating the right-side integral and letting \(u=4n-1\):</p>
 $$
 \begin{aligned}
 S &> \int_{1}^{2500} \frac{1}{2\sqrt{4n-1}} dn  \\ 
-  &> \int_{3}^{9999} \frac{1}{8\sqrt{u}} du \\
-  &> \frac{\sqrt{9999}}{4} - \frac{\sqrt{3}}{4} \\
-  &> 24.5657372669
+  &= \int_{3}^{9999} \frac{1}{8\sqrt{u}} du \\
+  &= \frac{\sqrt{9999}}{4} - \frac{\sqrt{3}}{4} \\
+  &\approx 24.5657372669
 \end{aligned}
 $$
           

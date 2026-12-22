@@ -131,8 +131,8 @@
   <link
     type="text/css"
     rel="stylesheet"
-    href="/css/main.bundle.min.c9f7a44f4f3cb4c591b35d7e9b8b2228447279215a7581adf00365ca8749796faf7737480a418017e16f92d64af016ad15856eb56c01e9ffda1b9c6d70d08a41.css"
-    integrity="sha512-yfekT088tMWRs11&#43;m4siKERyeSFadYGt8ANlyodJeW&#43;vdzdICkGAF&#43;FvktZK8BatFYVutWwB6f/aG5xtcNCKQQ==">
+    href="/css/main.bundle.min.df6e4a845d3614cadac936bb27624ccb3784068f35b0afab077b4fbc7b259ae2633648eb0450487728a4c577a1cb6b9d112ba7c2e7207c2e86e6d49c061bc468.css"
+    integrity="sha512-325KhF02FMrayTa7J2JMyzeEBo81sK&#43;rB3tPvHslmuJjNkjrBFBIdyikxXehy2udESunwucgfC6G5tScBhvEaA==">
 
   
   
@@ -1031,7 +1031,7 @@ $$</em></p>
     
 </h1>
 <div class="theorem">
-<p><strong>Theorem 4</strong> (Leading Asymptotic of the Multi-Gamma Functions). <em>The Leading Asymptotic of the \(\log G_n(x)\) has complexity \(\Theta(x^n \log x)\).</em></p>
+<p><strong>Theorem 4</strong> (Leading Asymptotic of the Multi-Gamma Functions). <em>The Leading Asymptotic of \(\log G_n(x)\) has complexity \(\Theta(x^n \log x)\).</em></p>
 </div>
 <div class="proof">
 <p><em>Proof.</em> We proceed by way of mathematical induction, showing the base case (\(n=1\)) and then proving for general \(n\) with \(n-1\) as inductive hypothesis.<br>
@@ -1068,18 +1068,18 @@ $$
 \begin{aligned}
         \log\left(G_{n}\left(x+1\right)\right)& =\sum_{k=1}^{x}\log\left(G_{n-1}\left(k\right)\right) \\
            & \asymp\sum_{k=1}^{x}k^{n-1}\log k \\
-            & = \int_{1}^{x}\left(k^{n-1}\log k\right)dk+\text{o}\left(k^{n-1}\log k\right)\\
+            & = \int_{1}^{x}\left(k^{n-1}\log k\right)dk+\text{O}\left(x^{n-1}\log x\right)\\
        \end{aligned}
 $$<p>With Integration by Parts, the resulting integral can be written as:
 </p>
 $$
 \begin{aligned}
-       & \left. \left[ \frac{k^{n}\left(n\log\left(k\right)-1\right)}{n^{2}} \right] \right|_{1}^{x} +       \text{o}\left(k^{n-1}\log k\right) \\
-        &=\frac{x^{n}\left(n\log x-1\right)}{n^{2}}-\frac{\left(n\log1-1\right)}{n^{2}} + \text{o}\left(k^{n-1}\log k\right) \\
-           &=\frac{x^{n}\left(n\log x-1\right)}{n^{2}}+\frac{1}{n^{2}} + \text{o}\left(k^{n-1}\log k\right) \\
+       & \left. \left[ \frac{k^{n}\left(n\log\left(k\right)-1\right)}{n^{2}} \right] \right|_{1}^{x} +       \text{O}\left(x^{n-1}\log x\right) \\
+        &=\frac{x^{n}\left(n\log x-1\right)}{n^{2}}-\frac{\left(n\log1-1\right)}{n^{2}} + \text{O}\left(x^{n-1}\log x\right) \\
+           &=\frac{x^{n}\left(n\log x-1\right)}{n^{2}}+\frac{1}{n^{2}} + \text{O}\left(x^{n-1}\log x\right) \\
        \end{aligned}
 $$<p>
-Since the leading term is of order \(x^n\log x\), and the remaining term \(\text{o}\left(k^{n-1}\log k\right)\) grows slower, the complexity of \(G_n\) must be \(\Theta (x^n \log x)\) ◻</p>
+Since the leading term is of order \(x^n\log x\), and the remaining term \(\text{O}\left(x^{n-1}\log x\right)\) grows slower, the complexity of \(\log G_n\) must be \(\Theta (x^n \log x)\) ◻</p>
 </div>
 
 <h1 class="relative group">References

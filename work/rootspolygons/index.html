@@ -136,8 +136,8 @@
   <link
     type="text/css"
     rel="stylesheet"
-    href="/css/main.bundle.min.c9f7a44f4f3cb4c591b35d7e9b8b2228447279215a7581adf00365ca8749796faf7737480a418017e16f92d64af016ad15856eb56c01e9ffda1b9c6d70d08a41.css"
-    integrity="sha512-yfekT088tMWRs11&#43;m4siKERyeSFadYGt8ANlyodJeW&#43;vdzdICkGAF&#43;FvktZK8BatFYVutWwB6f/aG5xtcNCKQQ==">
+    href="/css/main.bundle.min.df6e4a845d3614cadac936bb27624ccb3784068f35b0afab077b4fbc7b259ae2633648eb0450487728a4c577a1cb6b9d112ba7c2e7207c2e86e6d49c061bc468.css"
+    integrity="sha512-325KhF02FMrayTa7J2JMyzeEBo81sK&#43;rB3tPvHslmuJjNkjrBFBIdyikxXehy2udESunwucgfC6G5tScBhvEaA==">
 
   
   
@@ -407,7 +407,7 @@
     "keywords": ["math","geometry","roots of unity"],
     
     "mainEntityOfPage": "https://cochleoid.github.io/work/rootspolygons/",
-    "wordCount": "979"
+    "wordCount": "813"
   }]
   </script>
 
@@ -805,7 +805,7 @@
   <div class="flex flex-row flex-wrap items-center">
     
     
-      <time datetime="2025-07-12T00:00:00&#43;00:00">12 July 2025</time><span class="px-2 text-primary-500">&middot;</span><span>979 words</span><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">5 mins</span>
+      <time datetime="2025-07-12T00:00:00&#43;00:00">12 July 2025</time><span class="px-2 text-primary-500">&middot;</span><span>813 words</span><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">4 mins</span>
     
 
     
@@ -976,9 +976,8 @@
         
 
         <div class="article-content max-w-prose mb-20">
-          <p>
+          
 
-<em>Note: this is an excerpt from the ISEF 2025 project.</em></p>
 
 <h1 class="relative group">Introduction
     <div id="introduction" class="anchor"></div>
@@ -1184,38 +1183,6 @@ A = \frac{1}{2} \left| n r^2 \sin \left(\frac{2\pi}{n}\right) \right| = \frac{1}
     </span>
     
 </h2>
-<table>
-	<thead>
-			<tr>
-					<th>Algorithm</th>
-					<th>Time Complexity</th>
-					<th>Space Complexity</th>
-			</tr>
-	</thead>
-	<tbody>
-			<tr>
-					<td>Our Method</td>
-					<td><strong>O(n)</strong></td>
-					<td>O(n)</td>
-			</tr>
-			<tr>
-					<td>QuickHull</td>
-					<td>O(n log n) avg.</td>
-					<td>O(n)</td>
-			</tr>
-			<tr>
-					<td>Delaunay Triang.</td>
-					<td>O(n log n)</td>
-					<td>O(n)</td>
-			</tr>
-			<tr>
-					<td>Gift Wrapping</td>
-					<td>O(n h)</td>
-					<td>O(n)</td>
-			</tr>
-	</tbody>
-</table>
-<p><em>Table 1: Algorithm efficiency comparison</em></p>
 <p>When implemented in Python with Matplotlib, the algorithm is \( \mathbf{O(n)} \). A segment of the wireframe is shown below.</p>
 <p><figure><img
     class="my-0 rounded-md"
@@ -1230,7 +1197,7 @@ A = \frac{1}{2} \left| n r^2 \sin \left(\frac{2\pi}{n}\right) \right| = \frac{1}
     sizes="(min-width: 768px) 50vw, 65vw"
     data-zoom-src="/work/rootspolygons/image6.png"></figure>
 <br>
-<em>Figure 6: Three dodecahedron faces generated using algorithm</em></p>
+<em>Figure 5: Three dodecahedron faces generated using algorithm</em></p>
 
 <h1 class="relative group">Working in Three Dimensions
     <div id="working-in-three-dimensions" class="anchor"></div>
@@ -1260,55 +1227,6 @@ Where:</p>
 <li>\( \mathbf{n}_k \): Unit normal vector</li>
 <li>\( \mathbf{c}_k \): Centroid coordinates</li>
 </ul>
-
-<h1 class="relative group">Conclusions
-    <div id="conclusions" class="anchor"></div>
-    
-    <span
-        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
-        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#conclusions" aria-label="Anchor">#</a>
-    </span>
-    
-</h1>
-<p>In this project, we explored the properties of the roots of unity and derived key insights:</p>
-<ul>
-<li>
-<p><strong>2D Foundations</strong>:
-</p>
-\[
-\begin{aligned}
-a &= r \cos\left(\tfrac{\pi}{n}\right), & 
-\ell &= 2r \sin\left(\tfrac{\pi}{n}\right) \\
-P &= 2nr \sin\left(\tfrac{\pi}{n}\right), & 
-A &= \tfrac{1}{2}nr^2 \sin\left(\tfrac{2\pi}{n}\right)
-\end{aligned}
-\]</li>
-<li>
-<p><strong>3D Extensions</strong>:</p>
-<ul>
-<li>Developed O(n) linear-time polyhedron generation</li>
-<li>Implemented Rodrigues&rsquo; rotations for face generation</li>
-<li>Derived volume and surface area formulas</li>
-</ul>
-</li>
-</ul>
-
-<h1 class="relative group">References
-    <div id="references" class="anchor"></div>
-    
-    <span
-        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
-        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#references" aria-label="Anchor">#</a>
-    </span>
-    
-</h1>
-<ol>
-<li>Beutelspacher, Albrecht. <em>Projective Geometry</em>. Cambridge University Press, 1998.</li>
-<li>Coxeter, H. S. M. <em>Introduction to Geometry</em>. 2nd ed. Wiley, 1989.</li>
-<li>Coxeter, H. S. M., and S. L. Greitzer. <em>Geometry Revisited</em>. MAA Press, 2021. (Original work published 1967)</li>
-<li>Martin, George E. <em>Transformation Geometry</em>. Springer Science &amp; Business Media, 2012.</li>
-<li>Rotman, Joseph J. <em>A First Course in Abstract Algebra</em>. 3rd ed. Prentice Hall, 2000.</li>
-</ol>
 
           
           

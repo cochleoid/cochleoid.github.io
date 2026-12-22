@@ -131,8 +131,8 @@
   <link
     type="text/css"
     rel="stylesheet"
-    href="/css/main.bundle.min.c9f7a44f4f3cb4c591b35d7e9b8b2228447279215a7581adf00365ca8749796faf7737480a418017e16f92d64af016ad15856eb56c01e9ffda1b9c6d70d08a41.css"
-    integrity="sha512-yfekT088tMWRs11&#43;m4siKERyeSFadYGt8ANlyodJeW&#43;vdzdICkGAF&#43;FvktZK8BatFYVutWwB6f/aG5xtcNCKQQ==">
+    href="/css/main.bundle.min.df6e4a845d3614cadac936bb27624ccb3784068f35b0afab077b4fbc7b259ae2633648eb0450487728a4c577a1cb6b9d112ba7c2e7207c2e86e6d49c061bc468.css"
+    integrity="sha512-325KhF02FMrayTa7J2JMyzeEBo81sK&#43;rB3tPvHslmuJjNkjrBFBIdyikxXehy2udESunwucgfC6G5tScBhvEaA==">
 
   
   
@@ -402,7 +402,7 @@
     
     
     "mainEntityOfPage": "https://cochleoid.github.io/work/rootsofunityenvelopes/",
-    "wordCount": "205"
+    "wordCount": "202"
   }]
   </script>
 
@@ -800,7 +800,7 @@
   <div class="flex flex-row flex-wrap items-center">
     
     
-      <time datetime="2026-03-04T00:00:00&#43;00:00">4 March 2026</time><span class="px-2 text-primary-500">&middot;</span><span>205 words</span><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">1 min</span>
+      <time datetime="2026-03-04T00:00:00&#43;00:00">4 March 2026</time><span class="px-2 text-primary-500">&middot;</span><span>202 words</span><span class="px-2 text-primary-500">&middot;</span><span title="Reading time">1 min</span>
     
 
     
@@ -984,7 +984,7 @@
     
 </h1>
 <div class="theorem">
-<p><strong>Theorem 1</strong>. The vertices of an \(n\)-sided polygon can be represented as the \(n\)th roots of unity:
+<p><strong>Theorem 1</strong>. The vertices of a regular \(n\)-sided polygon can be represented as the \(n\)th roots of unity:
 </p>
 $$
 r e^{\frac{2\pi ik}{n}} = r\cos\left({\frac{2\pi k}{n}}\right) + i r\sin\left({\frac{2\pi k}{n}}\right),k=[1,2 \dots n]
@@ -1008,14 +1008,14 @@ $$</div>
     </span>
     
 </h1>
-<p>To form an envelope from a polygon’s edges, like the one above, we take the form of a line passing through any two points. Let the angle formed by the first point be \(\alpha\) and let its successor be \(\beta\):
+<p>To form an envelope from a polygon’s edges, we take the form of a line passing through any two points. Let the angle formed by the first point be \(\alpha\) and let its successor be \(\beta\):
 </p>
 $$
 \begin{align}
     & \left(x_{1},y_{1}\right)=\left(r\cos\alpha,r\sin\alpha\right) \\
-    &  \left(x_{1},y_{1}\right)=\left(r\cos\beta,r\sin\beta\right) \\
+    &  \left(x_{2},y_{2}\right)=\left(r\cos\beta,r\sin\beta\right) \\
 \end{align}
-$$<p>Then by Lemma 1.2, the line connecting any two adjacent vertices is represented by:
+$$<p>Then by Lemma 2, the line connecting any two adjacent vertices is represented by:
 </p>
 $$
 \begin{align} 
@@ -1034,7 +1034,7 @@ $$<p>Since \(\alpha\) and \(\beta\) must be consecutive angles inside the polygo
 </p>
 $$
 \begin{aligned}
-    y&=\left(\frac{\frac{2\pi\left(k+1\right)}{n}+\frac{2\pi k}{n}}{2}\right)\left(x-r\cos\left(\frac{2\pi k}{n}\right)\right)+r\sin\left(\frac{2\pi k}{n}\right)\\
+    y&=-\cot\left(\frac{\frac{2\pi\left(k+1\right)}{n}+\frac{2\pi k}{n}}{2}\right)\left(x-r\cos\left(\frac{2\pi k}{n}\right)\right)+r\sin\left(\frac{2\pi k}{n}\right)\\
     & =\boxed{\boldsymbol{-\cot\left(\frac{2\pi k+\pi}{n}\right)\left(x-r\cos\left(\frac{2\pi k}{n}\right)\right)+r\sin\left(\frac{2\pi k}{n}\right)}}
 \end{aligned}
 $$
