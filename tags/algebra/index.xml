@@ -20,21 +20,21 @@
     </item>
     
     <item>
-      <title>Vectors, Magnitudes and Dot Products</title>
-      <link>https://cochleoid.github.io/notes/vectormagnitudes/</link>
-      <pubDate>Fri, 11 Jul 2025 00:00:00 +0000</pubDate>
-      
-      <guid>https://cochleoid.github.io/notes/vectormagnitudes/</guid>
-      <description></description>
-      
-    </item>
-    
-    <item>
       <title>Vector Summation with Gauss&#39;s Formula</title>
       <link>https://cochleoid.github.io/problems/gaussvector/</link>
       <pubDate>Wed, 11 Jun 2025 00:00:00 +0000</pubDate>
       
       <guid>https://cochleoid.github.io/problems/gaussvector/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Absolute Value Equations</title>
+      <link>https://cochleoid.github.io/notes/absolutevalue/</link>
+      <pubDate>Tue, 21 May 2024 00:00:00 +0000</pubDate>
+      
+      <guid>https://cochleoid.github.io/notes/absolutevalue/</guid>
       <description></description>
       
     </item>
@@ -65,6 +65,26 @@
       <pubDate>Sun, 03 Mar 2024 00:00:00 +0000</pubDate>
       
       <guid>https://cochleoid.github.io/notes/algebraicfactor/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Quadratics</title>
+      <link>https://cochleoid.github.io/notes/quadratics/</link>
+      <pubDate>Sun, 11 Jun 2023 00:00:00 +0000</pubDate>
+      
+      <guid>https://cochleoid.github.io/notes/quadratics/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Five Proofs of Gauss&#39;s Formula for Summing Integers</title>
+      <link>https://cochleoid.github.io/notes/gaussproofs/</link>
+      <pubDate>Sat, 01 Apr 2023 00:00:00 +0000</pubDate>
+      
+      <guid>https://cochleoid.github.io/notes/gaussproofs/</guid>
       <description></description>
       
     </item>

@@ -7,7 +7,27 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 Adrian</copyright>
-    <lastBuildDate>Sat, 16 Aug 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://cochleoid.github.io/tags/calculus/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 13 Aug 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://cochleoid.github.io/tags/calculus/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Inverse Radical Sums</title>
+      <link>https://cochleoid.github.io/problems/inverseradicalsums/</link>
+      <pubDate>Thu, 13 Aug 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://cochleoid.github.io/problems/inverseradicalsums/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Tangent Substitution in Integration</title>
+      <link>https://cochleoid.github.io/notes/tansubstitution/</link>
+      <pubDate>Sat, 30 Aug 2025 00:00:00 +0000</pubDate>
+      
+      <guid>https://cochleoid.github.io/notes/tansubstitution/</guid>
+      <description></description>
+      
+    </item>
     
     <item>
       <title>Curved Surface Area Sections Over a Sphere</title>
