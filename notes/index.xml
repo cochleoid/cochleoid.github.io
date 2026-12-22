@@ -7,7 +7,17 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 Adrian</copyright>
-    <lastBuildDate>Fri, 11 Jul 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://cochleoid.github.io/notes/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 30 Aug 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://cochleoid.github.io/notes/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Tangent Substitution in Integration</title>
+      <link>https://cochleoid.github.io/notes/tansubstitution/</link>
+      <pubDate>Sat, 30 Aug 2025 00:00:00 +0000</pubDate>
+      
+      <guid>https://cochleoid.github.io/notes/tansubstitution/</guid>
+      <description></description>
+      
+    </item>
     
     <item>
       <title>Basic Exponential Functions</title>
@@ -35,6 +45,36 @@
       <pubDate>Fri, 11 Jul 2025 00:00:00 +0000</pubDate>
       
       <guid>https://cochleoid.github.io/notes/vectormagnitudes/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Deriving Projectile Formulas with Calculus</title>
+      <link>https://cochleoid.github.io/notes/projectilecalculus/</link>
+      <pubDate>Sat, 21 Jun 2025 00:00:00 +0000</pubDate>
+      
+      <guid>https://cochleoid.github.io/notes/projectilecalculus/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>The Three Main Methods for Triangle Area</title>
+      <link>https://cochleoid.github.io/notes/threetriangles/</link>
+      <pubDate>Wed, 15 Jan 2025 00:00:00 +0000</pubDate>
+      
+      <guid>https://cochleoid.github.io/notes/threetriangles/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Expected Value with Tables, Binomials, and Areas</title>
+      <link>https://cochleoid.github.io/notes/expectedvalue/</link>
+      <pubDate>Wed, 18 Dec 2024 00:00:00 +0000</pubDate>
+      
+      <guid>https://cochleoid.github.io/notes/expectedvalue/</guid>
       <description></description>
       
     </item>
@@ -115,6 +155,16 @@
       <pubDate>Sun, 11 Jun 2023 00:00:00 +0000</pubDate>
       
       <guid>https://cochleoid.github.io/notes/quadratics/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Five Proofs of Gauss&#39;s Formula for Summing Integers</title>
+      <link>https://cochleoid.github.io/notes/gaussproofs/</link>
+      <pubDate>Sat, 01 Apr 2023 00:00:00 +0000</pubDate>
+      
+      <guid>https://cochleoid.github.io/notes/gaussproofs/</guid>
       <description></description>
       
     </item>

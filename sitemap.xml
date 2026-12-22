@@ -39,7 +39,7 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://cochleoid.github.io/work/inverseradicalsums/</loc>
+    <loc>https://cochleoid.github.io/problems/inverseradicalsums/</loc>
     <lastmod>2026-08-13T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -129,7 +129,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://cochleoid.github.io/problems/tansubstitution/</loc>
+    <loc>https://cochleoid.github.io/notes/</loc>
+    <lastmod>2025-08-30T00:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cochleoid.github.io/notes/tansubstitution/</loc>
     <lastmod>2025-08-30T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -159,19 +165,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://cochleoid.github.io/notes/</loc>
-    <lastmod>2025-07-11T00:00:00+00:00</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://cochleoid.github.io/notes/vectormagnitudes/</loc>
     <lastmod>2025-07-11T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://cochleoid.github.io/problems/projectilecalculus/</loc>
+    <loc>https://cochleoid.github.io/notes/projectilecalculus/</loc>
     <lastmod>2025-06-21T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -189,13 +189,13 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://cochleoid.github.io/problems/threetriangles/</loc>
+    <loc>https://cochleoid.github.io/notes/threetriangles/</loc>
     <lastmod>2025-01-15T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://cochleoid.github.io/problems/expectedvalue/</loc>
+    <loc>https://cochleoid.github.io/notes/expectedvalue/</loc>
     <lastmod>2024-12-18T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -255,7 +255,7 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://cochleoid.github.io/problems/gaussproofs/</loc>
+    <loc>https://cochleoid.github.io/notes/gaussproofs/</loc>
     <lastmod>2023-04-01T00:00:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
