@@ -2,29 +2,29 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Linear Algebra on Adrian Hernandez Vega</title>
-    <link>https://cochleoid.github.io/tags/linear-algebra/</link>
+    <link>https://adrianhv.com/tags/linear-algebra/</link>
     <description>Recent content in Linear Algebra on Adrian Hernandez Vega</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 Adrian Hernandez Vega</copyright>
-    <lastBuildDate>Fri, 11 Jul 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://cochleoid.github.io/tags/linear-algebra/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 11 Jul 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://adrianhv.com/tags/linear-algebra/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
       <title>Vectors, Magnitudes and Dot Products</title>
-      <link>https://cochleoid.github.io/notes/vectormagnitudes/</link>
+      <link>https://adrianhv.com/notes/vectormagnitudes/</link>
       <pubDate>Fri, 11 Jul 2025 00:00:00 +0000</pubDate>
       
-      <guid>https://cochleoid.github.io/notes/vectormagnitudes/</guid>
+      <guid>https://adrianhv.com/notes/vectormagnitudes/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Cramer&#39;s Rule in R2</title>
-      <link>https://cochleoid.github.io/work/cramersrule/</link>
+      <link>https://adrianhv.com/work/cramersrule/</link>
       <pubDate>Thu, 23 Mar 2023 00:00:00 +0000</pubDate>
       
-      <guid>https://cochleoid.github.io/work/cramersrule/</guid>
+      <guid>https://adrianhv.com/work/cramersrule/</guid>
       <description></description>
       
     </item>

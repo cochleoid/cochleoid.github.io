@@ -2,109 +2,109 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Work on Adrian Hernandez Vega</title>
-    <link>https://cochleoid.github.io/work/</link>
+    <link>https://adrianhv.com/work/</link>
     <description>Recent content in Work on Adrian Hernandez Vega</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 Adrian Hernandez Vega</copyright>
-    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://cochleoid.github.io/work/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://adrianhv.com/work/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
       <title>Deriving Hankel Representations for Barnes-Type Functions</title>
-      <link>https://cochleoid.github.io/work/barnesgcontour/</link>
+      <link>https://adrianhv.com/work/barnesgcontour/</link>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
       
-      <guid>https://cochleoid.github.io/work/barnesgcontour/</guid>
+      <guid>https://adrianhv.com/work/barnesgcontour/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Hankel Representations from Power Series</title>
-      <link>https://cochleoid.github.io/work/hankelrepresentations/</link>
+      <link>https://adrianhv.com/work/hankelrepresentations/</link>
       <pubDate>Mon, 31 Aug 2026 00:00:00 +0000</pubDate>
       
-      <guid>https://cochleoid.github.io/work/hankelrepresentations/</guid>
+      <guid>https://adrianhv.com/work/hankelrepresentations/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>A Simple Induction for Nested Gamma Asymptotics</title>
-      <link>https://cochleoid.github.io/work/nestedgammainduction/</link>
+      <link>https://adrianhv.com/work/nestedgammainduction/</link>
       <pubDate>Sat, 06 Jun 2026 00:00:00 +0000</pubDate>
       
-      <guid>https://cochleoid.github.io/work/nestedgammainduction/</guid>
+      <guid>https://adrianhv.com/work/nestedgammainduction/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Geometric Sequences, Hypergeometric Sequences, and Partitions</title>
-      <link>https://cochleoid.github.io/work/hypergeometricmapping/</link>
+      <link>https://adrianhv.com/work/hypergeometricmapping/</link>
       <pubDate>Tue, 07 Apr 2026 00:00:00 +0000</pubDate>
       
-      <guid>https://cochleoid.github.io/work/hypergeometricmapping/</guid>
+      <guid>https://adrianhv.com/work/hypergeometricmapping/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Closed Cartesian Form for Polygon Envelopes</title>
-      <link>https://cochleoid.github.io/work/rootsofunityenvelopes/</link>
+      <link>https://adrianhv.com/work/rootsofunityenvelopes/</link>
       <pubDate>Wed, 04 Mar 2026 00:00:00 +0000</pubDate>
       
-      <guid>https://cochleoid.github.io/work/rootsofunityenvelopes/</guid>
+      <guid>https://adrianhv.com/work/rootsofunityenvelopes/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Proving Gauss&#39;s Formula with the Shoelace Formula</title>
-      <link>https://cochleoid.github.io/work/shoelacegauss/</link>
+      <link>https://adrianhv.com/work/shoelacegauss/</link>
       <pubDate>Wed, 25 Feb 2026 00:00:00 +0000</pubDate>
       
-      <guid>https://cochleoid.github.io/work/shoelacegauss/</guid>
+      <guid>https://adrianhv.com/work/shoelacegauss/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Curved Surface Area Sections Over a Sphere</title>
-      <link>https://cochleoid.github.io/work/sphericalsections/</link>
+      <link>https://adrianhv.com/work/sphericalsections/</link>
       <pubDate>Sat, 16 Aug 2025 00:00:00 +0000</pubDate>
       
-      <guid>https://cochleoid.github.io/work/sphericalsections/</guid>
+      <guid>https://adrianhv.com/work/sphericalsections/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Representing Polygons through the Roots of Unity</title>
-      <link>https://cochleoid.github.io/work/rootspolygons/</link>
+      <link>https://adrianhv.com/work/rootspolygons/</link>
       <pubDate>Sat, 12 Jul 2025 00:00:00 +0000</pubDate>
       
-      <guid>https://cochleoid.github.io/work/rootspolygons/</guid>
+      <guid>https://adrianhv.com/work/rootspolygons/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>A Triangle&#39;s Orthocenter Given Its Coordinates</title>
-      <link>https://cochleoid.github.io/work/orthocenterformula/</link>
+      <link>https://adrianhv.com/work/orthocenterformula/</link>
       <pubDate>Wed, 19 Apr 2023 00:00:00 +0000</pubDate>
       
-      <guid>https://cochleoid.github.io/work/orthocenterformula/</guid>
+      <guid>https://adrianhv.com/work/orthocenterformula/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Cramer&#39;s Rule in R2</title>
-      <link>https://cochleoid.github.io/work/cramersrule/</link>
+      <link>https://adrianhv.com/work/cramersrule/</link>
       <pubDate>Thu, 23 Mar 2023 00:00:00 +0000</pubDate>
       
-      <guid>https://cochleoid.github.io/work/cramersrule/</guid>
+      <guid>https://adrianhv.com/work/cramersrule/</guid>
       <description></description>
       
     </item>

@@ -2,159 +2,159 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Notes on Adrian Hernandez Vega</title>
-    <link>https://cochleoid.github.io/notes/</link>
+    <link>https://adrianhv.com/notes/</link>
     <description>Recent content in Notes on Adrian Hernandez Vega</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 Adrian Hernandez Vega</copyright>
-    <lastBuildDate>Sat, 30 Aug 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://cochleoid.github.io/notes/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 30 Aug 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://adrianhv.com/notes/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
       <title>Tangent Substitution in Integration</title>
-      <link>https://cochleoid.github.io/notes/tansubstitution/</link>
+      <link>https://adrianhv.com/notes/tansubstitution/</link>
       <pubDate>Sat, 30 Aug 2025 00:00:00 +0000</pubDate>
       
-      <guid>https://cochleoid.github.io/notes/tansubstitution/</guid>
+      <guid>https://adrianhv.com/notes/tansubstitution/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Basic Exponential Functions</title>
-      <link>https://cochleoid.github.io/notes/basicexponentials/</link>
+      <link>https://adrianhv.com/notes/basicexponentials/</link>
       <pubDate>Fri, 11 Jul 2025 00:00:00 +0000</pubDate>
       
-      <guid>https://cochleoid.github.io/notes/basicexponentials/</guid>
+      <guid>https://adrianhv.com/notes/basicexponentials/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Divisor Arithmetic</title>
-      <link>https://cochleoid.github.io/notes/divisorarithmetic/</link>
+      <link>https://adrianhv.com/notes/divisorarithmetic/</link>
       <pubDate>Fri, 11 Jul 2025 00:00:00 +0000</pubDate>
       
-      <guid>https://cochleoid.github.io/notes/divisorarithmetic/</guid>
+      <guid>https://adrianhv.com/notes/divisorarithmetic/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Vectors, Magnitudes and Dot Products</title>
-      <link>https://cochleoid.github.io/notes/vectormagnitudes/</link>
+      <link>https://adrianhv.com/notes/vectormagnitudes/</link>
       <pubDate>Fri, 11 Jul 2025 00:00:00 +0000</pubDate>
       
-      <guid>https://cochleoid.github.io/notes/vectormagnitudes/</guid>
+      <guid>https://adrianhv.com/notes/vectormagnitudes/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Deriving Projectile Formulas with Calculus</title>
-      <link>https://cochleoid.github.io/notes/projectilecalculus/</link>
+      <link>https://adrianhv.com/notes/projectilecalculus/</link>
       <pubDate>Sat, 21 Jun 2025 00:00:00 +0000</pubDate>
       
-      <guid>https://cochleoid.github.io/notes/projectilecalculus/</guid>
+      <guid>https://adrianhv.com/notes/projectilecalculus/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>The Three Main Methods for Triangle Area</title>
-      <link>https://cochleoid.github.io/notes/threetriangles/</link>
+      <link>https://adrianhv.com/notes/threetriangles/</link>
       <pubDate>Wed, 15 Jan 2025 00:00:00 +0000</pubDate>
       
-      <guid>https://cochleoid.github.io/notes/threetriangles/</guid>
+      <guid>https://adrianhv.com/notes/threetriangles/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Expected Value with Tables, Binomials, and Areas</title>
-      <link>https://cochleoid.github.io/notes/expectedvalue/</link>
+      <link>https://adrianhv.com/notes/expectedvalue/</link>
       <pubDate>Wed, 18 Dec 2024 00:00:00 +0000</pubDate>
       
-      <guid>https://cochleoid.github.io/notes/expectedvalue/</guid>
+      <guid>https://adrianhv.com/notes/expectedvalue/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Absolute Value Equations</title>
-      <link>https://cochleoid.github.io/notes/absolutevalue/</link>
+      <link>https://adrianhv.com/notes/absolutevalue/</link>
       <pubDate>Tue, 21 May 2024 00:00:00 +0000</pubDate>
       
-      <guid>https://cochleoid.github.io/notes/absolutevalue/</guid>
+      <guid>https://adrianhv.com/notes/absolutevalue/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Introduction to the Asymptotes of a Rational Function</title>
-      <link>https://cochleoid.github.io/notes/rationalasymptotes/</link>
+      <link>https://adrianhv.com/notes/rationalasymptotes/</link>
       <pubDate>Tue, 21 May 2024 00:00:00 +0000</pubDate>
       
-      <guid>https://cochleoid.github.io/notes/rationalasymptotes/</guid>
+      <guid>https://adrianhv.com/notes/rationalasymptotes/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Logarithmic Differentiation with Some Examples</title>
-      <link>https://cochleoid.github.io/notes/logdiff/</link>
+      <link>https://adrianhv.com/notes/logdiff/</link>
       <pubDate>Fri, 12 Apr 2024 00:00:00 +0000</pubDate>
       
-      <guid>https://cochleoid.github.io/notes/logdiff/</guid>
+      <guid>https://adrianhv.com/notes/logdiff/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Finding Elementary Inverse Functions</title>
-      <link>https://cochleoid.github.io/notes/introinverses/</link>
+      <link>https://adrianhv.com/notes/introinverses/</link>
       <pubDate>Mon, 04 Mar 2024 00:00:00 +0000</pubDate>
       
-      <guid>https://cochleoid.github.io/notes/introinverses/</guid>
+      <guid>https://adrianhv.com/notes/introinverses/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Some Algebraic Factorizations</title>
-      <link>https://cochleoid.github.io/notes/algebraicfactor/</link>
+      <link>https://adrianhv.com/notes/algebraicfactor/</link>
       <pubDate>Sun, 03 Mar 2024 00:00:00 +0000</pubDate>
       
-      <guid>https://cochleoid.github.io/notes/algebraicfactor/</guid>
+      <guid>https://adrianhv.com/notes/algebraicfactor/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Circles</title>
-      <link>https://cochleoid.github.io/notes/introcircles/</link>
+      <link>https://adrianhv.com/notes/introcircles/</link>
       <pubDate>Sat, 22 Jul 2023 00:00:00 +0000</pubDate>
       
-      <guid>https://cochleoid.github.io/notes/introcircles/</guid>
+      <guid>https://adrianhv.com/notes/introcircles/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Quadratics</title>
-      <link>https://cochleoid.github.io/notes/quadratics/</link>
+      <link>https://adrianhv.com/notes/quadratics/</link>
       <pubDate>Sun, 11 Jun 2023 00:00:00 +0000</pubDate>
       
-      <guid>https://cochleoid.github.io/notes/quadratics/</guid>
+      <guid>https://adrianhv.com/notes/quadratics/</guid>
       <description></description>
       
     </item>
     
     <item>
       <title>Five Proofs of Gauss&#39;s Formula for Summing Integers</title>
-      <link>https://cochleoid.github.io/notes/gaussproofs/</link>
+      <link>https://adrianhv.com/notes/gaussproofs/</link>
       <pubDate>Sat, 01 Apr 2023 00:00:00 +0000</pubDate>
       
-      <guid>https://cochleoid.github.io/notes/gaussproofs/</guid>
+      <guid>https://adrianhv.com/notes/gaussproofs/</guid>
       <description></description>
       
     </item>

@@ -2,19 +2,19 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Spanish on Adrian Hernandez Vega</title>
-    <link>https://cochleoid.github.io/tags/spanish/</link>
+    <link>https://adrianhv.com/tags/spanish/</link>
     <description>Recent content in Spanish on Adrian Hernandez Vega</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 Adrian Hernandez Vega</copyright>
-    <lastBuildDate>Sat, 28 Mar 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://cochleoid.github.io/tags/spanish/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 28 Mar 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://adrianhv.com/tags/spanish/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
       <title>NSE Medal Calculator</title>
-      <link>https://cochleoid.github.io/guides/nse-score-calculator/</link>
+      <link>https://adrianhv.com/guides/nse-score-calculator/</link>
       <pubDate>Sat, 28 Mar 2026 00:00:00 +0000</pubDate>
       
-      <guid>https://cochleoid.github.io/guides/nse-score-calculator/</guid>
+      <guid>https://adrianhv.com/guides/nse-score-calculator/</guid>
       <description></description>
       
     </item>
