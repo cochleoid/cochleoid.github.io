@@ -981,7 +981,7 @@
           
 
 
-<h1 class="relative group">Introduction
+<h2 class="relative group">Introduction
     <div id="introduction" class="anchor"></div>
     
     <span
@@ -989,7 +989,7 @@
         <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#introduction" aria-label="Anchor">#</a>
     </span>
     
-</h1>
+</h2>
 <p>It is well known that the &ldquo;roots of unity&rdquo; \( x^n=1 \) are equally distributed across a circle. Since the angles formed are equal, connecting the endpoints would create a regular polygon. To graph this figure, we must find an expression for the vertices.</p>
 <p>This comes down to solving \( x^n=1 \) generally. Consider the fact that all points are distributed across a circle of \( 2\pi \) radians. If there are \( n \) points, then each one must be \( \frac{2\pi}{n} \) radians away from each other. To then rotate each point into position, utilize the \( \cos \theta + i \sin \theta \) function:</p>
 \[
@@ -1009,7 +1009,7 @@
 <br>
 <em>Figure 1: Distinct polygons formed for different values of n</em></p>
 
-<h1 class="relative group">Apothem and Side Length
+<h2 class="relative group">Apothem and Side Length
     <div id="apothem-and-side-length" class="anchor"></div>
     
     <span
@@ -1017,7 +1017,7 @@
         <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#apothem-and-side-length" aria-label="Anchor">#</a>
     </span>
     
-</h1>
+</h2>
 <p>The apothem is defined as the length from the center of the shape to the midpoint of a side. Since all the apothems are equal, it suffices to compute just one apothem. Begin by splitting the polygon into \( n \) equal isosceles triangles. Then, divide each into two triangles with angles of \( \frac{\pi}{n} \). Constructing these triangles would allow us to find both the apothem and polygon side length using trigonometric ratios.</p>
 <p><figure><img
     class="my-0 rounded-md"
@@ -1054,7 +1054,7 @@
 \[
 \boxed{P=n\ell=2nr\sin\left(\frac{\pi}{n}\right)}
 \]
-<h1 class="relative group">Computing the Area
+<h2 class="relative group">Computing the Area
     <div id="computing-the-area" class="anchor"></div>
     
     <span
@@ -1062,12 +1062,12 @@
         <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#computing-the-area" aria-label="Anchor">#</a>
     </span>
     
-</h1>
+</h2>
 <p>The classical formula for polygon area is \( \frac{Pa}{2} \). Since both the perimeter and apothem length have been found, it is now possible to find the total area of the discrete-sided polygon. Plugging in the known perimeter and apothem length, the area is  \( A=nr^2\sin\left(\frac{\pi}{n}\right)\cos\left(\frac{\pi}{n}\right) \). And by using the trigonometric identity \( 2\sin x \cos x = \sin(2x) \), the expression can be turned into:</p>
 \[
 \boxed{A = \frac{1}{2}nr^2\sin\left(\frac{2\pi}{n}\right)}
 \]
-<h1 class="relative group">Transition Polygons
+<h2 class="relative group">Transition Polygons
     <div id="transition-polygons" class="anchor"></div>
     
     <span
@@ -1075,7 +1075,7 @@
         <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#transition-polygons" aria-label="Anchor">#</a>
     </span>
     
-</h1>
+</h2>
 <p>For regular polygons, the vertices are equally spaced on the unit circle. However, before using the same coordinate form, we must confirm the rotational structure is preserved. Even if each vertex must be a fraction of a turn, the form can be expressed as:</p>
 \[
 x_k=re^{i\frac{2\pi k}{n}}
@@ -1098,7 +1098,7 @@ r^2 \left( \cos \left(\frac{2\pi k}{n}\right) \sin \left(\frac{2\pi (k+1)}{n}\ri
 A = \frac{1}{2} \left| n r^2 \sin \left(\frac{2\pi}{n}\right) \right| = \frac{1}{2} nr^2 \sin \left(\frac{2\pi}{n}\right)
 \]<p>Interestingly, the area formula is the same regardless of whether the polygon is regular or irregular.</p>
 
-<h1 class="relative group">Transition Sample: Triangle to Square
+<h2 class="relative group">Transition Sample: Triangle to Square
     <div id="transition-sample-triangle-to-square" class="anchor"></div>
     
     <span
@@ -1106,7 +1106,7 @@ A = \frac{1}{2} \left| n r^2 \sin \left(\frac{2\pi}{n}\right) \right| = \frac{1}
         <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#transition-sample-triangle-to-square" aria-label="Anchor">#</a>
     </span>
     
-</h1>
+</h2>
 <p><figure><img
     class="my-0 rounded-md"
     loading="lazy"
@@ -1122,7 +1122,7 @@ A = \frac{1}{2} \left| n r^2 \sin \left(\frac{2\pi}{n}\right) \right| = \frac{1}
 
 <em>Figure 4: Triangle to square transition phases</em></p>
 
-<h1 class="relative group">Extending to Three Dimensions
+<h2 class="relative group">Extending to Three Dimensions
     <div id="extending-to-three-dimensions" class="anchor"></div>
     
     <span
@@ -1130,9 +1130,9 @@ A = \frac{1}{2} \left| n r^2 \sin \left(\frac{2\pi}{n}\right) \right| = \frac{1}
         <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#extending-to-three-dimensions" aria-label="Anchor">#</a>
     </span>
     
-</h1>
+</h2>
 
-<h2 class="relative group">Implementation
+<h3 class="relative group">Implementation
     <div id="implementation" class="anchor"></div>
     
     <span
@@ -1140,7 +1140,7 @@ A = \frac{1}{2} \left| n r^2 \sin \left(\frac{2\pi}{n}\right) \right| = \frac{1}
         <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#implementation" aria-label="Anchor">#</a>
     </span>
     
-</h2>
+</h3>
 <p>For regular polyhedrons of Schläfli symbol \( \{p,q\} \), we extend planar root-of-unity constructions to 3D through rotational symmetry. For the dodecahedron \( \{5,3\} \):</p>
 <ol>
 <li><strong>Base Polygon Generation</strong>: Initialize a regular pentagon in the \( xy \)-plane using 5th roots of unity</li>
@@ -1176,7 +1176,7 @@ A = \frac{1}{2} \left| n r^2 \sin \left(\frac{2\pi}{n}\right) \right| = \frac{1}
 <li>Edge-length preservation</li>
 </ul>
 
-<h2 class="relative group">Algorithm Efficiency
+<h3 class="relative group">Algorithm Efficiency
     <div id="algorithm-efficiency" class="anchor"></div>
     
     <span
@@ -1184,7 +1184,7 @@ A = \frac{1}{2} \left| n r^2 \sin \left(\frac{2\pi}{n}\right) \right| = \frac{1}
         <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#algorithm-efficiency" aria-label="Anchor">#</a>
     </span>
     
-</h2>
+</h3>
 <p>When implemented in Python with Matplotlib, the algorithm is \( \mathbf{O(n)} \). A segment of the wireframe is shown below.</p>
 <p><figure><img
     class="my-0 rounded-md"
@@ -1201,7 +1201,7 @@ A = \frac{1}{2} \left| n r^2 \sin \left(\frac{2\pi}{n}\right) \right| = \frac{1}
 <br>
 <em>Figure 5: Three dodecahedron faces generated using algorithm</em></p>
 
-<h1 class="relative group">Working in Three Dimensions
+<h2 class="relative group">Working in Three Dimensions
     <div id="working-in-three-dimensions" class="anchor"></div>
     
     <span
@@ -1209,9 +1209,9 @@ A = \frac{1}{2} \left| n r^2 \sin \left(\frac{2\pi}{n}\right) \right| = \frac{1}
         <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#working-in-three-dimensions" aria-label="Anchor">#</a>
     </span>
     
-</h1>
+</h2>
 
-<h2 class="relative group">Volume
+<h3 class="relative group">Volume
     <div id="volume" class="anchor"></div>
     
     <span
@@ -1219,7 +1219,7 @@ A = \frac{1}{2} \left| n r^2 \sin \left(\frac{2\pi}{n}\right) \right| = \frac{1}
         <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#volume" aria-label="Anchor">#</a>
     </span>
     
-</h2>
+</h3>
 \[
 \boxed{V = \frac{1}{3} \sum_{k=1}^F A_k \cdot \left(\mathbf{c}_k \cdot \mathbf{n}_k\right)}
 \]<p>
